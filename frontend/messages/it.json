@@ -1,0 +1,369 @@
+{
+  "hero": {
+    "title": "Scopri la Magia del Sud del Sinai",
+    "subtitle": "Scopri i trasporti di lusso, i safari emozionanti e le indimenticabili avventure in mare.",
+    "bookTransfer": "Prenota Trasferimento",
+    "exploreTours": "Esplora i Tour"
+  },
+  "services": {
+    "title": "I Nostri Servizi Premium",
+    "transfers": "Trasferimenti di Lusso",
+    "transfersDesc": "Arriva con stile con la nostra flotta di veicoli premium.",
+    "safari": "Avventure Safari",
+    "safariDesc": "Esplora il maestoso deserto del Sinai in quad.",
+    "sea": "Attività in Mare",
+    "seaDesc": "Tuffati nelle acque cristalline del Mar Rosso.",
+    "learnMore": "Scopri di più →"
+  },
+  "destinations": {
+    "title": "Destinazioni in Evidenza",
+    "sharm": "Sharm El Sheikh",
+    "dahab": "Dahab",
+    "taba": "Taba",
+    "blueHole": "Blue Hole"
+  },
+  "cta": {
+    "title": "Pronto per un viaggio indimenticabile?",
+    "subtitle": "Unisciti a migliaia di viaggiatori soddisfatti che hanno vissuto il vero lusso del Sud del Sinai con noi.",
+    "button": "Contattaci Oggi"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "destinations": "Destinazioni",
+    "login": "Accedi",
+    "register": "Registrati",
+    "safari": "Safari",
+    "transfers": "Trasferimenti",
+    "yacht": "Viaggi in Yacht",
+    "waterSports": "Sport Acquatici",
+    "about": "Chi Siamo",
+    "contact": "Contattaci",
+    "dolphinShow": "Spettacolo Delfini",
+    "nightClub": "Discoteche"
+  },
+  "safariPage": {
+    "title": "Avventure Safari",
+    "subtitle": "Vivi il brivido del deserto del Sinai. Attraversa le dune dorate, visita gli autentici accampamenti beduini e ammira tramonti mozzafiato.",
+    "bookNow": "Prenota Ora",
+    "items": {
+      "t1": {
+        "name": "Quad al tramonto a Sharm",
+        "type": "Avventura",
+        "duration": "3 Ore",
+        "price": 40,
+        "img": "/safari.png"
+      },
+      "t2": {
+        "name": "Cena Beduina a Dahab",
+        "type": "Culturale",
+        "duration": "5 Ore",
+        "price": 65,
+        "img": "/safari-dahab.png"
+      },
+      "t3": {
+        "name": "Safari in Jeep al Canyon Colorato",
+        "type": "Esplorazione",
+        "duration": "Giorno Intero",
+        "price": 85,
+        "img": "/safari.png"
+      }
+    },
+    "badge": "Safari",
+    "adventure": "Avventura",
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessun safari disponibile al momento."
+  },
+  "yachtPage": {
+    "title": "Viaggi in Yacht",
+    "subtitle": "Naviga nelle acque cristalline del Mar Rosso nel massimo del lusso.",
+    "bookNow": "Prenota Ora",
+    "items": {
+      "t1": {
+        "name": "Noleggio Yacht VIP a Sharm",
+        "type": "Lusso",
+        "duration": "Giorno Intero",
+        "price": 500,
+        "img": "/yacht.png"
+      },
+      "t2": {
+        "name": "Crociera romantica al tramonto a Dahab",
+        "type": "Coppie",
+        "duration": "3 Ore",
+        "price": 150,
+        "img": "/yacht.png"
+      },
+      "t3": {
+        "name": "Snorkeling a Ras Mohammed",
+        "type": "Avventura",
+        "duration": "Mezza Giornata",
+        "price": 80,
+        "img": "/yacht-snorkeling.png"
+      }
+    },
+    "badge": "Yacht",
+    "luxury": "Lusso",
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessun viaggio in yacht disponibile al momento."
+  },
+  "waterSportsPage": {
+    "title": "Sport Acquatici",
+    "subtitle": "Senti l'adrenalina con i nostri emozionanti sport acquatici.",
+    "bookNow": "Prenota Ora",
+    "items": {
+      "t1": {
+        "name": "Esperienza di Parasailing a Sharm",
+        "type": "Brivido",
+        "duration": "15 Min",
+        "price": 45,
+        "img": "/water-sports.png"
+      },
+      "t2": {
+        "name": "Giro in Banana Boat a Dahab",
+        "type": "Divertimento",
+        "duration": "20 Min",
+        "price": 15,
+        "img": "/banana-boat.png"
+      },
+      "t3": {
+        "name": "Barca con Fondo di Vetro",
+        "type": "Famiglia",
+        "duration": "1 Ora",
+        "price": 25,
+        "img": "/glass-bottom.png"
+      }
+    },
+    "badge": "Sport Acquatici",
+    "fun": "Divertimento",
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessuno sport acquatico disponibile al momento."
+  },
+  "transfersPage": {
+    "title": "Trasferimenti di Lusso",
+    "subtitle": "Viaggia nel massimo comfort e stile in tutto il Sud Sinai con la nostra flotta.",
+    "bookNow": "Prenota Ora",
+    "items": {
+      "t1": {
+        "name": "Aeroporto - Sharm Centro",
+        "type": "SUV di Lusso",
+        "capacity": "4",
+        "price": 50,
+        "img": "/suv.png"
+      },
+      "t2": {
+        "name": "Sharm El Sheikh - Dahab",
+        "type": "Van Premium",
+        "capacity": "8",
+        "price": 120,
+        "img": "/transfer-van.png"
+      },
+      "t3": {
+        "name": "Aeroporto - Taba",
+        "type": "Berlina Prima Classe",
+        "capacity": "3",
+        "price": 200,
+        "img": "/suv.png"
+      }
+    }
+  },
+  "footer": {
+    "description": "Il principale servizio di viaggi e trasporti di lusso nel Sud Sinai.",
+    "quickLinks": "Link Rapidi",
+    "contactInfo": "Contatti",
+    "address": "Naama Bay, Sharm El Sheikh, Sud Sinai, Egitto",
+    "phone": "+20 123 456 7890",
+    "email": "info@sinailuxury.com",
+    "rights": "© 2026 Sinai Luxury. Tutti i diritti riservati."
+  },
+  "homeAbout": {
+    "title": "Scopri il Vero Lusso",
+    "description": "Ti offriamo il meglio del Sud Sinai. Dagli yacht privati ai safari nel deserto VIP, ogni viaggio è progettato con eccellenza.",
+    "readMore": "Scopri di più su di noi"
+  },
+  "aboutPage": {
+    "title": "Chi Siamo",
+    "subtitle": "Elevando lo standard del turismo nel Sud Sinai",
+    "missionTitle": "La Nostra Missione",
+    "missionText": "Offrire esperienze di viaggio indimenticabili e di alto livello.",
+    "whyUsTitle": "Perché Sceglierci?",
+    "why1": "Flotta VIP",
+    "why2": "Partnership Esclusive",
+    "why3": "Assistenza 24/7"
+  },
+  "contactPage": {
+    "title": "Contattaci",
+    "subtitle": "Siamo qui per aiutarti a pianificare la tua vacanza perfetta.",
+    "formName": "Il tuo nome",
+    "formEmail": "Indirizzo Email",
+    "formMessage": "Come possiamo aiutarti?",
+    "submit": "Invia Messaggio",
+    "infoTitle": "Mettiti in Contatto",
+    "hours": "Orari di Apertura: 24/7",
+    "sending": "Invio in corso...",
+    "sent": "Messaggio inviato con successo!",
+    "failed": "Invio del messaggio fallito.",
+    "error": "Errore di connessione al server.",
+    "addressLabel": "Indirizzo",
+    "phoneLabel": "Telefono",
+    "emailLabel": "Email",
+    "supportTitle": "Supporto 24/7"
+  },
+  "transferForm": {
+    "local": "Locale (Sharm El Sheikh)",
+    "intercity": "Trasferimenti interurbani",
+    "pickup": "Luogo di ritiro",
+    "dropoff": "Luogo di consegna",
+    "date": "Data",
+    "time": "Ora",
+    "passengers": "Passeggeri",
+    "search": "Cerca Trasferimenti",
+    "fromGov": "Dal Governatorato",
+    "toCity": "Alla Città",
+    "carType": "Tipo di auto",
+    "sinai": "All'interno del Sud Sinai",
+    "pickupLabelLocal": "Area di Partenza",
+    "dropoffLabelLocal": "Area di Arrivo",
+    "choosePickup": "-- Scegli Area di Partenza --",
+    "chooseDropoff": "-- Scegli Area di Arrivo --",
+    "exactPickupLabel": "Dettagli (Hotel / Numero di Volo)",
+    "exactPickupPlaceholder": "es. Hotel Rixos, o Volo MS312",
+    "exactDropoffLabel": "Dettagli (Nome Hotel o Indirizzo)",
+    "exactDropoffPlaceholder": "es. Hotel Savoy, o Soho Square",
+    "selectedCar": "Auto Selezionata:",
+    "availableCars": "Auto Disponibili",
+    "transferCar": "Auto di Trasferimento",
+    "upTo": "Fino a",
+    "passengersText": "passeggeri",
+    "standardCapacity": "Capacità Standard",
+    "model": "Modello",
+    "viewDetails": "Vedi Dettagli",
+    "bookNow": "Prenota Ora"
+  },
+  "homeAboutNew": {
+    "title": "Chi Siamo",
+    "p1": "Sinai Luxury è la tua destinazione principale per scoprire la magia del Sud Sinai in uno stile lussuoso e unico. Offriamo un'esperienza turistica completa che unisce comfort, avventura e lusso.",
+    "p2": "Sia che tu stia cercando un emozionante safari nel cuore del deserto, un magico tour in mare sugli ultimi yacht o servizi di trasferimento VIP che garantiscano comfort e privacy, il nostro team professionale è qui per soddisfare tutte le tue esigenze con i più alti standard di qualità.",
+    "button": "Scopri di Più"
+  },
+  "homeServices": {
+    "s1Title": "Trasferimenti VIP di Lusso",
+    "s1Desc": "Trasferimenti aeroportuali e trasporti verso tutte le tue destinazioni nel Sinai con una flotta di veicoli moderni per comfort e sicurezza.",
+    "s2Title": "Tour Safari",
+    "s2Desc": "Esplora l'incantevole deserto del Sinai e vivi un'avventura indimenticabile tra montagne e valli su veicoli 4x4.",
+    "s3Title": "Noleggio Yacht",
+    "s3Desc": "Goditi gite in mare lussuose e completamente private a bordo degli yacht più recenti nel Mar Rosso.",
+    "s4Title": "Attività Marittime",
+    "s4Desc": "Emozionanti avventure acquatiche tra cui immersioni, snorkeling e sport acquatici nelle spiagge più belle.",
+    "s5Title": "Spettacolo dei Delfini",
+    "s5Desc": "Un'esperienza divertente per te e la tua famiglia osservando le creature marine più intelligenti in spettacoli spettacolari.",
+    "s6Title": "Discoteche",
+    "s6Desc": "Goditi la migliore vita notturna e le feste nelle discoteche più esclusive di Sharm El Sheikh."
+  },
+  "homeExperiences": {
+    "title": "Esperienze",
+    "e1Title": "Immersioni a Ras Mohamed",
+    "e1Desc": "La destinazione perfetta nel Mar Rosso per scoprire magnifiche barriere coralline.",
+    "e2Title": "Osservazione delle Stelle nel Deserto",
+    "e2Desc": "Un'esperienza unica sotto il cielo stellato del deserto orientale."
+  },
+  "homeTestimonials": {
+    "title": "Testimonianze",
+    "t1Text": "Abbiamo davvero apprezzato il viaggio in safari, l'organizzazione era eccellente e le auto erano moderne e confortevoli. Sicuramente ripeteremo l'esperienza.",
+    "t1Name": "Sarah Mohamed",
+    "t1Role": "Ospite",
+    "t2Text": "L'esperienza di immersione a Ras Mohamed è stata surreale grazie al personale professionale che ci ha accompagnato per tutto il viaggio.",
+    "t2Name": "John Smith",
+    "t2Role": "Turista"
+  },
+  "homeContact": {
+    "title": "Pronto per la tua prossima esperienza?",
+    "namePlaceholder": "Nome",
+    "phonePlaceholder": "Telefono",
+    "submit": "Contattaci"
+  },
+  "login": {
+    "title": "Accedi al tuo account",
+    "or": "Oppure",
+    "createAccount": "crea un nuovo account",
+    "email": "Indirizzo email",
+    "password": "Password",
+    "remember": "Ricordami",
+    "signIn": "Accedi",
+    "failed": "Accesso fallito",
+    "error": "Si è verificato un errore. Riprova."
+  },
+  "register": {
+    "title": "Crea un nuovo account",
+    "or": "Oppure",
+    "signIn": "accedi al tuo account",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Indirizzo email",
+    "password": "Password",
+    "create": "Crea Account"
+  },
+  "dashboard": {
+    "loading": "Caricamento...",
+    "myBookings": "Le mie prenotazioni",
+    "customTransfer": "Trasferimento personalizzato",
+    "id": "ID:",
+    "noBookings": "Non hai ancora nessuna prenotazione.",
+    "noNotifications": "Nessuna notifica.",
+    "admin": "Amministratore",
+    "premium": "Membro Premium"
+  },
+  "chat": {
+    "messages": "Messaggi",
+    "selectUser": "Seleziona un utente per chattare",
+    "online": "Online",
+    "selectContact": "Seleziona un contatto per iniziare",
+    "typeMessage": "Scrivi un messaggio...",
+    "calling": "Chiamata in corso...",
+    "incomingCall": "Chiamata vocale in arrivo...",
+    "inCall": "In Chiamata",
+    "reject": "Chiamata rifiutata"
+  },
+  "auth": {
+    "forgotPassword": "Password dimenticata",
+    "forgotPasswordDesc": "Inserisci la tua email per ricevere un link di reimpostazione della password",
+    "sendResetLink": "Invia link di reimpostazione",
+    "resetPassword": "Reimposta password",
+    "newPassword": "Nuova password",
+    "confirmNewPassword": "Conferma nuova password",
+    "resetPasswordDesc": "Inserisci la tua nuova password di seguito",
+    "passwordMismatch": "Le password non corrispondono",
+    "backToLogin": "Torna al login"
+  },
+  "serviceDetails": {
+    "loading": "Caricamento dettagli servizio...",
+    "notFound": "Servizio non trovato",
+    "overview": "Panoramica",
+    "noDetails": "Nessun dettaglio aggiuntivo disponibile per questo servizio al momento.",
+    "includes": "Cosa è incluso",
+    "priceStart": "Il prezzo parte da",
+    "perService": "/ servizio",
+    "maxCapacity": "Capacità massima:",
+    "people": "persone",
+    "type": "Tipo:",
+    "modelYear": "Anno di modello:",
+    "bookNow": "Prenota Ora"
+  },
+  "serviceCard": {
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessun articolo disponibile al momento.",
+    "bookNow": "Prenota Ora"
+  },
+  "dolphinShowPage": {
+    "badge": "Spettacolo Delfini",
+    "show": "Spettacolo",
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessuno spettacolo di delfini disponibile al momento."
+  },
+  "nightClubPage": {
+    "badge": "Vita Notturna",
+    "nightlife": "Festa",
+    "show": "Festa",
+    "viewDetails": "Vedi Dettagli",
+    "noItems": "Nessun evento notturno disponibile al momento."
+  }
+}

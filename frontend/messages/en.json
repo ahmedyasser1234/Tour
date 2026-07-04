@@ -1,0 +1,375 @@
+{
+  "hero": {
+    "title": "Discover the Magic of South Sinai",
+    "subtitle": "Experience luxury transportation, thrilling safaris, and unforgettable sea adventures.",
+    "bookTransfer": "Book Transfer",
+    "exploreTours": "Explore Tours"
+  },
+  "services": {
+    "title": "Our Premium Services",
+    "transfers": "Luxury Transfers",
+    "transfersDesc": "Arrive in style with our premium fleet of vehicles.",
+    "safari": "Safari Adventures",
+    "safariDesc": "Explore the majestic Sinai desert on quad bikes.",
+    "sea": "Sea Activities",
+    "seaDesc": "Dive into the pristine waters of the Red Sea.",
+    "learnMore": "Learn more →"
+  },
+  "destinations": {
+    "title": "Featured Destinations",
+    "sharm": "Sharm El Sheikh",
+    "dahab": "Dahab",
+    "taba": "Taba",
+    "blueHole": "Blue Hole"
+  },
+  "cta": {
+    "title": "Ready for an unforgettable journey?",
+    "subtitle": "Join thousands of satisfied travelers who have experienced the true luxury of South Sinai with us.",
+    "button": "Contact Us Today"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "destinations": "Destinations",
+    "login": "Login",
+    "register": "Register",
+    "safari": "Safari",
+    "transfers": "Transfers",
+    "yacht": "Yacht Trips",
+    "waterSports": "Water Sports",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "dolphinShow": "Dolphin Show",
+    "nightClub": "Night Clubs"
+  },
+  "dolphinShowPage": {
+    "title": "Amazing Dolphin Shows",
+    "subtitle": "Watch the smartest marine creatures in dazzling shows suitable for the whole family.",
+    "bookNow": "Book Show Now",
+    "badge": "Dolphin Show",
+    "show": "Show",
+    "viewDetails": "View Details",
+    "noItems": "No dolphin shows available at the moment."
+  },
+  "nightClubPage": {
+    "title": "Night Clubs & Parties",
+    "subtitle": "Enjoy the best parties and music nights at the finest nightlife spots in South Sinai.",
+    "bookNow": "Book Your Night Now",
+    "badge": "Nightlife",
+    "nightlife": "Party",
+    "show": "Party",
+    "viewDetails": "View Details",
+    "noItems": "No night club events available at the moment."
+  },
+  "safariPage": {
+    "title": "Safari Adventures",
+    "subtitle": "Experience the thrill of the Sinai desert. Ride through golden dunes, visit authentic Bedouin camps, and witness breathtaking sunsets.",
+    "bookNow": "Book Now",
+    "items": {
+      "t1": {
+        "name": "Sunset Quad Biking in Sharm",
+        "type": "Adventure",
+        "duration": "3 Hours",
+        "price": 40,
+        "img": "/safari.png"
+      },
+      "t2": {
+        "name": "Bedouin Dinner & Stargazing in Dahab",
+        "type": "Cultural",
+        "duration": "5 Hours",
+        "price": 65,
+        "img": "/safari-dahab.png"
+      },
+      "t3": {
+        "name": "Colored Canyon Jeep Safari",
+        "type": "Exploration",
+        "duration": "Full Day",
+        "price": 85,
+        "img": "/safari.png"
+      }
+    },
+    "badge": "Safari",
+    "adventure": "Adventure",
+    "viewDetails": "View Details",
+    "noItems": "No safari trips available at the moment."
+  },
+  "yachtPage": {
+    "title": "Yacht Trips",
+    "subtitle": "Sail the crystal-clear waters of the Red Sea in ultimate luxury. Enjoy private chefs, premium snorkeling spots, and five-star service on board.",
+    "bookNow": "Book Now",
+    "items": {
+      "t1": {
+        "name": "VIP Private Yacht Rental in Sharm",
+        "type": "Luxury",
+        "duration": "Full Day",
+        "price": 500,
+        "img": "/yacht.png"
+      },
+      "t2": {
+        "name": "Sunset Romantic Cruise in Dahab",
+        "type": "Couples",
+        "duration": "3 Hours",
+        "price": 150,
+        "img": "/yacht.png"
+      },
+      "t3": {
+        "name": "Ras Mohammed Snorkeling",
+        "type": "Adventure",
+        "duration": "Half Day",
+        "price": 80,
+        "img": "/yacht-snorkeling.png"
+      }
+    },
+    "badge": "Yachts",
+    "luxury": "Luxury",
+    "viewDetails": "View Details",
+    "noItems": "No yacht trips available at the moment."
+  },
+  "waterSportsPage": {
+    "title": "Water Sports",
+    "subtitle": "Feel the adrenaline with our exciting water sports. From flying high above the sea to exploring underwater life without getting wet.",
+    "bookNow": "Book Now",
+    "items": {
+      "t1": {
+        "name": "Parasailing Experience in Sharm",
+        "type": "Thrill",
+        "duration": "15 Mins",
+        "price": 45,
+        "img": "/water-sports.png"
+      },
+      "t2": {
+        "name": "Banana Boat Group Ride in Dahab",
+        "type": "Fun",
+        "duration": "20 Mins",
+        "price": 15,
+        "img": "/banana-boat.png"
+      },
+      "t3": {
+        "name": "Glass Bottom Boat Tour",
+        "type": "Family",
+        "duration": "1 Hour",
+        "price": 25,
+        "img": "/glass-bottom.png"
+      }
+    },
+    "badge": "Water Sports",
+    "fun": "Thrill",
+    "viewDetails": "View Details",
+    "noItems": "No water sports available at the moment."
+  },
+  "transfersPage": {
+    "title": "Luxury Transfers",
+    "subtitle": "Travel in ultimate comfort and style across South Sinai with our premium fleet of luxury vehicles and professional chauffeurs.",
+    "bookNow": "Book Now",
+    "items": {
+      "t1": {
+        "name": "Airport to Sharm City Center",
+        "type": "Luxury SUV",
+        "capacity": "4",
+        "price": 50,
+        "img": "/suv.png"
+      },
+      "t2": {
+        "name": "Sharm El Sheikh to Dahab",
+        "type": "Premium Van",
+        "capacity": "8",
+        "price": 120,
+        "img": "/transfer-van.png"
+      },
+      "t3": {
+        "name": "Airport to Taba Resort",
+        "type": "First Class Sedan",
+        "capacity": "3",
+        "price": 200,
+        "img": "/suv.png"
+      }
+    }
+  },
+  "footer": {
+    "description": "South Sinai's premier luxury travel and transportation service. Experience the Red Sea like never before.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "address": "Naama Bay, Sharm El Sheikh, South Sinai, Egypt",
+    "phone": "+20 123 456 7890",
+    "email": "info@sinailuxury.com",
+    "rights": "© 2026 Sinai Luxury. All rights reserved."
+  },
+  "homeAbout": {
+    "title": "Discover True Luxury",
+    "description": "With years of experience in curating bespoke travel experiences, we bring you the absolute best of South Sinai. From private yachts to VIP desert safaris, every journey is designed with excellence in mind.",
+    "readMore": "Read More About Us"
+  },
+  "aboutPage": {
+    "title": "About Us",
+    "subtitle": "Elevating the standard of tourism in South Sinai",
+    "missionTitle": "Our Mission",
+    "missionText": "To provide unforgettable, high-end travel experiences that showcase the natural beauty and rich culture of South Sinai, ensuring safety, comfort, and absolute luxury for every guest.",
+    "whyUsTitle": "Why Choose Us?",
+    "why1": "VIP Fleet & Premium Transportation",
+    "why2": "Exclusive Partnerships with Top Yachts & Resorts",
+    "why3": "24/7 Concierge & Multilingual Guides"
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help you plan your perfect getaway.",
+    "formName": "Your Name",
+    "formEmail": "Email Address",
+    "formMessage": "How can we help you?",
+    "submit": "Send Message",
+    "infoTitle": "Get in Touch",
+    "hours": "Operating Hours: 24/7",
+    "sending": "Sending...",
+    "sent": "Message sent successfully!",
+    "failed": "Failed to send message.",
+    "error": "Error connecting to server.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "supportTitle": "24/7 Support"
+  },
+  "transferForm": {
+    "local": "Local (Sharm El Sheikh)",
+    "intercity": "Inter-City Transfers",
+    "pickup": "Pick-up Location",
+    "dropoff": "Drop-off Location",
+    "date": "Date",
+    "time": "Time",
+    "passengers": "Passengers",
+    "search": "Book Now",
+    "fromGov": "From Governorate",
+    "toCity": "To City",
+    "carType": "Car Type",
+    "sinai": "Inside South Sinai",
+    "pickupLabelLocal": "Pickup Area",
+    "dropoffLabelLocal": "Dropoff Area",
+    "choosePickup": "-- Choose Pickup Area --",
+    "chooseDropoff": "-- Choose Dropoff Area --",
+    "exactPickupLabel": "Details (Hotel / Flight Number)",
+    "exactPickupPlaceholder": "e.g., Rixos Hotel, or Flight MS312",
+    "exactDropoffLabel": "Details (Hotel Name or Address)",
+    "exactDropoffPlaceholder": "e.g., Savoy Hotel, or Soho Square",
+    "selectedCar": "Selected Car:",
+    "availableCars": "Available Cars",
+    "transferCar": "Transfer Car",
+    "upTo": "Up to",
+    "passengersText": "passengers",
+    "standardCapacity": "Standard Capacity",
+    "model": "Model",
+    "viewDetails": "View Details",
+    "bookNow": "Book Now"
+  },
+  "homeAboutNew": {
+    "title": "About Us",
+    "p1": "Sinai Luxury is your premier destination to discover the magic of South Sinai in a luxurious and unique style. We offer a comprehensive tourism experience that combines comfort, adventure, and luxury.",
+    "p2": "Whether you are looking for an exciting safari in the heart of the desert, a magical sea tour on the latest yachts, or VIP transfer services ensuring comfort and privacy, our professional team is here to meet all your needs with the highest quality standards.",
+    "button": "Discover More"
+  },
+  "homeServices": {
+    "s1Title": "VIP Luxury Transfers",
+    "s1Desc": "Airport transfers and transportation to all your destinations in Sinai with a fleet of modern vehicles for comfort and safety.",
+    "s2Title": "Safari Tours",
+    "s2Desc": "Explore the enchanting Sinai desert and live an unforgettable adventure among mountains and valleys in 4x4 vehicles.",
+    "s3Title": "Yacht Rentals",
+    "s3Desc": "Enjoy luxurious and entirely private sea trips on board the latest yachts in the Red Sea.",
+    "s4Title": "Sea Activities",
+    "s4Desc": "Exciting water adventures including diving, snorkeling, and water sports at the most beautiful beaches.",
+    "s5Title": "Dolphin Show",
+    "s5Desc": "An enjoyable experience for you and your family watching the smartest marine creatures in spectacular shows.",
+    "s6Title": "Nightclubs",
+    "s6Desc": "Enjoy the best nightlife and parties in the finest nightclubs in Sharm El Sheikh."
+  },
+  "homeExperiences": {
+    "title": "Experiences",
+    "e1Title": "Ras Mohamed Diving",
+    "e1Desc": "The perfect destination in the Red Sea to discover magnificent coral reefs.",
+    "e2Title": "Desert Stargazing",
+    "e2Desc": "A unique experience under the clear starry sky of the Eastern Desert."
+  },
+  "homeTestimonials": {
+    "title": "Testimonials",
+    "t1Text": "We thoroughly enjoyed the safari trip, the organization was excellent and the cars were modern and comfortable. Will definitely repeat the experience.",
+    "t1Name": "Sarah Mohamed",
+    "t1Role": "Guest",
+    "t2Text": "The diving experience in Ras Mohamed was surreal thanks to the professional staff who accompanied us throughout the trip.",
+    "t2Name": "John Smith",
+    "t2Role": "Tourist"
+  },
+  "homeContact": {
+    "title": "Ready for your next experience?",
+    "namePlaceholder": "Name",
+    "phonePlaceholder": "Phone",
+    "submit": "Contact Us"
+  },
+  "dashboard": {
+    "loading": "Loading...",
+    "myBookings": "My Bookings",
+    "customTransfer": "Custom Transfer",
+    "id": "ID:",
+    "noBookings": "You don't have any bookings yet.",
+    "noNotifications": "No notifications.",
+    "admin": "Administrator",
+    "premium": "Premium Member"
+  },
+  "chat": {
+    "messages": "Messages",
+    "selectUser": "Select a user to start chatting",
+    "online": "Online",
+    "selectContact": "Select a contact to begin",
+    "typeMessage": "Type your message...",
+    "calling": "Calling...",
+    "incomingCall": "Incoming voice call...",
+    "inCall": "In Call",
+    "reject": "Call rejected"
+  },
+  "login": {
+    "title": "Sign in to your account",
+    "or": "Or",
+    "createAccount": "create a new account",
+    "email": "Email address",
+    "password": "Password",
+    "remember": "Remember me",
+    "signIn": "Sign in",
+    "failed": "Login failed",
+    "error": "An error occurred. Please try again."
+  },
+  "register": {
+    "title": "Create a new account",
+    "or": "Or",
+    "signIn": "sign in to your account",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email address",
+    "password": "Password",
+    "create": "Create Account"
+  },
+  "auth": {
+    "forgotPassword": "Forgot Password",
+    "forgotPasswordDesc": "Enter your email to receive a password reset link",
+    "sendResetLink": "Send Reset Link",
+    "resetPassword": "Reset Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "resetPasswordDesc": "Enter your new password below",
+    "passwordMismatch": "Passwords do not match",
+    "backToLogin": "Back to Login"
+  },
+  "serviceDetails": {
+    "loading": "Loading service details...",
+    "notFound": "Service not found",
+    "overview": "Overview",
+    "noDetails": "No additional details available for this service currently.",
+    "includes": "What's included",
+    "priceStart": "Price starts from",
+    "perService": "/ service",
+    "maxCapacity": "Max capacity:",
+    "people": "people",
+    "type": "Type:",
+    "modelYear": "Model year:",
+    "bookNow": "Book Now"
+  },
+  "serviceCard": {
+    "viewDetails": "View Details",
+    "noItems": "No items available at the moment.",
+    "bookNow": "Book Now"
+  }
+}
